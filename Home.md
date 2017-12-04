@@ -1,7 +1,7 @@
 This repository demonstrates the following:
 
 * How to implement a multi-branch pipeline using Jenkins
-* How to detect the branch being built and spin up a "Side car" container for that branch are ensure that the host port the container maps to is not already in use
+* How to detect the branch being built and spin up a "Side car" container for that branch and ensure that the host port the container maps to is not already in use
 *** The use of a build slave for spinning containers up on **
 
 The build pipeline in the Jenkins file carries out the following:
